@@ -1,4 +1,4 @@
 pandas
 numpy
 scikit-learn==1.3.2
-evidently
+evidently  # ==0.2.8  # Try this version

@@ -12,7 +12,7 @@ default_args = {
     'email_on_failure': False,
     'email_on_retry': False,
     'retries': 1,
-    'retry_delay': timedelta(minutes=5),
+    'retry_delay': timedelta(minutes=3),
 }
 
 def condition_check(ti):
@@ -41,7 +41,7 @@ drift_check_task = DockerOperator(
     do_xcom_push=True,
     dag=dag,
     mount_tmp_dir=False,
-    mounts=[Mount(source='C:/Users/Oscar/OneDrive - ZHAW/s - FS 2025/MLOps/Project/docker_airflow/scripts', #change to absolute path, 
+    mounts=[Mount(source='C:/Users/Oscar/OneDrive - ZHAW/s - FS 2025/MLOps/Project/docker_airflow/scripts', # must be absolute path 
                   target='/opt/airflow/scripts', 
                   type='bind')]
     
@@ -67,10 +67,10 @@ model_retrain_task = DockerOperator(
     dag=dag,
     mount_tmp_dir=False,
         mounts=[
-        Mount(source='C:\Users\Oscar\OneDrive - ZHAW\s - FS 2025\MLOps\Project\storage', #change to absolute path, 
+        Mount(source='C:/Users/Oscar/OneDrive - ZHAW/s - FS 2025/MLOps/Project/storage', # must be absolute path  
               target='/opt/airflow/storage', 
               type='bind'),
-        Mount(source='C:\Users\Oscar\OneDrive - ZHAW\s - FS 2025\MLOps\Project\docker_airflow\scripts', #change to absolute path, 
+        Mount(source='C:/Users/Oscar/OneDrive - ZHAW/s - FS 2025/MLOps/Project/docker_airflow/scripts', # must be absolute path  
                   target='/opt/airflow/scripts', 
                   type='bind')  
 
