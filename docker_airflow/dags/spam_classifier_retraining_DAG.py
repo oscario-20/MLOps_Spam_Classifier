@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 default_args = {
     'owner': 'TheSpamDetectors',
     'depends_on_past': False,
-    'start_date': datetime(2024, 1, 1),
+    'start_date': datetime(2025, 1, 1),
     'email_on_failure': False,
     'email_on_retry': False,
     'retries': 1,
@@ -24,10 +24,10 @@ def condition_check(ti):
 
 # Define the DAG
 dag = DAG(
-    'spam_classifier_monthly_model_retraining',
+    'spam_detector_weekly_retraining',  # New name reflecting weekly schedule
     default_args=default_args,
-    description='A DAG that checks for data drift monthly and conditionally retrains a model',
-    schedule_interval='0 0 7 * *',  # At 00:00 on day-of-month 1.
+    description='A DAG for weekly check and model retrain every Tuesday at 12:20',
+    schedule_interval='20 12 * * 2',  # At 12:20 on Tuesdays
     catchup=False
 )
 
@@ -41,7 +41,7 @@ drift_check_task = DockerOperator(
     do_xcom_push=True,
     dag=dag,
     mount_tmp_dir=False,
-    mounts=[Mount(source='deploy_model/docker_airflow/scripts', #change to absolute path, 
+    mounts=[Mount(source='C:/Users/Oscar/OneDrive - ZHAW/s - FS 2025/MLOps/Project/docker_airflow/scripts', #change to absolute path, 
                   target='/opt/airflow/scripts', 
                   type='bind')]
     
@@ -67,10 +67,10 @@ model_retrain_task = DockerOperator(
     dag=dag,
     mount_tmp_dir=False,
         mounts=[
-        Mount(source='deploy_model/storage', #change to absolute path, 
+        Mount(source='C:\Users\Oscar\OneDrive - ZHAW\s - FS 2025\MLOps\Project\storage', #change to absolute path, 
               target='/opt/airflow/storage', 
               type='bind'),
-        Mount(source='docker_airflow/scripts', #change to absolute path, 
+        Mount(source='C:\Users\Oscar\OneDrive - ZHAW\s - FS 2025\MLOps\Project\docker_airflow\scripts', #change to absolute path, 
                   target='/opt/airflow/scripts', 
                   type='bind')  
 
