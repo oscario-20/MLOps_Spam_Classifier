@@ -1,9 +1,9 @@
+from docker.types import Mount
+from datetime import datetime, timedelta
 import airflow
 from airflow import DAG
 from airflow.operators.python_operator import ShortCircuitOperator
 from airflow.providers.docker.operators.docker import DockerOperator
-from docker.types import Mount
-from datetime import datetime, timedelta
 
 default_args = {
     'owner': 'TheSpamDetectors',

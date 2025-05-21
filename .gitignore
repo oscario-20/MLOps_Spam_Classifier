@@ -2,3 +2,4 @@
 spam_classifier/
 docker_airflow/logs
 docker_airflow/scripts/project_spam_classifier/project_spam_classifier
+storage/spam_Emails_data.csv

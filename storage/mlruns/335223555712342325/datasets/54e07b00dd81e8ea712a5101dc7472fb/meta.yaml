@@ -1,0 +1,9 @@
+digest: f75c50df
+name: data_TF-IDF_Naive Bayes
+profile: '{"num_rows": 155081, "num_elements": 465243}'
+schema: '{"mlflow_colspec": [{"type": "string", "name": "email", "required": true},
+  {"type": "long", "name": "spam", "required": true}, {"type": "long", "name": "ModelOutput",
+  "required": true}]}'
+source: '{"tags": {"mlflow.user": "Oscar", "mlflow.source.name": "C:\\Users\\Oscar\\AppData\\Roaming\\Python\\Python312\\site-packages\\ipykernel_launcher.py",
+  "mlflow.source.type": "LOCAL"}}'
+source_type: code

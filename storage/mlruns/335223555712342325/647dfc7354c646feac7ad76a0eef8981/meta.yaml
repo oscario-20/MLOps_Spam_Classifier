@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/Oscar/OneDrive%20-%20ZHAW/s%20-%20FS%202025/MLOps/Project/storage/mlruns/335223555712342325/647dfc7354c646feac7ad76a0eef8981/artifacts
+end_time: 1747783002463
+entry_point_name: ''
+experiment_id: '335223555712342325'
+lifecycle_stage: active
+run_id: 647dfc7354c646feac7ad76a0eef8981
+run_name: run_TF-IDF_Logistic Regression
+run_uuid: 647dfc7354c646feac7ad76a0eef8981
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1747782976065
+status: 3
+tags: []
+user_id: Oscar

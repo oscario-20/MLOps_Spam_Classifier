@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/Oscar/OneDrive%20-%20ZHAW/s%20-%20FS%202025/MLOps/Project/storage/mlruns/335223555712342325/71a4733b038a405a9d1a56f16fc64a18/artifacts
+end_time: 1747783382865
+entry_point_name: ''
+experiment_id: '335223555712342325'
+lifecycle_stage: active
+run_id: 71a4733b038a405a9d1a56f16fc64a18
+run_name: run_BoW_Logistic Regression
+run_uuid: 71a4733b038a405a9d1a56f16fc64a18
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1747783320096
+status: 3
+tags: []
+user_id: Oscar

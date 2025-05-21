@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/Oscar/OneDrive%20-%20ZHAW/s%20-%20FS%202025/MLOps/Project/storage/mlruns/335223555712342325/842713155f7048549583103e325b4dd7/artifacts
+end_time: 1747782575684
+entry_point_name: ''
+experiment_id: '335223555712342325'
+lifecycle_stage: active
+run_id: 842713155f7048549583103e325b4dd7
+run_name: run_TF-IDF_Naive Bayes
+run_uuid: 842713155f7048549583103e325b4dd7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1747782562608
+status: 3
+tags: []
+user_id: Oscar
